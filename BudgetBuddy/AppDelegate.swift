@@ -1,9 +1,7 @@
 //
 //  AppDelegate.swift
 //  BudgetBuddy
-//
-//  Created by 강신영 on 12/2/26.
-//
+//	//
 
 import UIKit
 

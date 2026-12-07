@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "heroicons-wallet-solid-512.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"

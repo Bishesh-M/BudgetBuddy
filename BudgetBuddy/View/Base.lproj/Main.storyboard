@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="25408" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="0m9-qr-zlF">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="25407"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController storyboardIdentifier="HomeViewController" id="BYZ-38-t0r" customClass="ViewController" customModule="BudgetBuddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="BudgetBuddy" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="vWX-fh-wuu">
+                                <rect key="frame" x="24" y="120" width="345" height="42"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="42" id="GI8-qN-2fz"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="32"/>
+                                <color key="textColor" systemColor="systemGreenColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Your financial overview" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pea-D0-7tj">
+                                <rect key="frame" x="24" y="165" width="345" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="3e8-DM-bo1"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="IG3-xZ-Xoy">
+                                <rect key="frame" x="24" y="210" width="345" height="145"/>
+                                <color key="backgroundColor" systemColor="systemGreenColor"/>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="16"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Remaining Balance" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HNM-ZC-cqp">
+                                <rect key="frame" x="44" y="230" width="305" height="25"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="25" id="R4x-uN-bqU"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="18"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$500.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dMa-Id-2GR">
+                                <rect key="frame" x="44" y="265" width="305" height="55"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="40"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$0.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="USX-pT-gRU">
+                                <rect key="frame" x="209" y="410" width="160" height="40"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                <color key="textColor" systemColor="systemRedColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total Spent" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="ReM-5j-pRe">
+                                <rect key="frame" x="209" y="380" width="160" height="25"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$500.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Rxt-jL-G4s">
+                                <rect key="frame" x="24" y="410" width="160" height="40"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="26"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Total Budget" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="ufn-Tr-ZFO">
+                                <rect key="frame" x="24" y="380" width="160" height="25"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" systemColor="secondaryLabelColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Budget Progress" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="B2a-tD-Rny">
+                                <rect key="frame" x="24" y="485" width="345" height="30"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="20"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Within Budget" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="yQh-DB-Wp4">
+                                <rect key="frame" x="24" y="555" width="345" height="25"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                                <color key="textColor" systemColor="systemGreenColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" progressImage="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="SZZ-TL-hS3">
+                                <rect key="frame" x="24" y="530" width="345" height="4"/>
+                                <color key="progressTintColor" systemColor="systemGreenColor"/>
+                                <color key="trackTintColor" systemColor="systemGray4Color"/>
+                            </progressView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemGroupedBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="pea-D0-7tj" firstAttribute="trailing" secondItem="IG3-xZ-Xoy" secondAttribute="trailing" id="5kY-5T-9b0"/>
+                            <constraint firstItem="ReM-5j-pRe" firstAttribute="top" secondItem="IG3-xZ-Xoy" secondAttribute="bottom" constant="25" id="7J5-ae-zPI"/>
+                            <constraint firstItem="vWX-fh-wuu" firstAttribute="trailing" secondItem="pea-D0-7tj" secondAttribute="trailing" id="7gr-3F-P9P"/>
+                            <constraint firstItem="HNM-ZC-cqp" firstAttribute="trailing" secondItem="dMa-Id-2GR" secondAttribute="trailing" id="A8u-Ii-2sX"/>
+                            <constraint firstItem="HNM-ZC-cqp" firstAttribute="top" secondItem="pea-D0-7tj" secondAttribute="bottom" constant="40" id="Avk-HO-V4j"/>
+                            <constraint firstItem="vWX-fh-wuu" firstAttribute="leading" secondItem="pea-D0-7tj" secondAttribute="leading" id="D2B-fQ-icC"/>
+                            <constraint firstItem="Rxt-jL-G4s" firstAttribute="trailing" secondItem="ufn-Tr-ZFO" secondAttribute="trailing" id="Hko-uo-0hP"/>
+                            <constraint firstItem="pea-D0-7tj" firstAttribute="leading" secondItem="IG3-xZ-Xoy" secondAttribute="leading" id="Jgi-2C-iBl"/>
+                            <constraint firstItem="SZZ-TL-hS3" firstAttribute="top" secondItem="B2a-tD-Rny" secondAttribute="bottom" constant="15" id="Miw-bT-PcE"/>
+                            <constraint firstItem="ReM-5j-pRe" firstAttribute="top" secondItem="dMa-Id-2GR" secondAttribute="bottom" constant="60" id="NEb-8c-ks6"/>
+                            <constraint firstItem="vWX-fh-wuu" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="7" id="Q9b-Ar-nYc"/>
+                            <constraint firstItem="USX-pT-gRU" firstAttribute="trailing" secondItem="ReM-5j-pRe" secondAttribute="trailing" id="Qe7-eq-2y8"/>
+                            <constraint firstItem="dMa-Id-2GR" firstAttribute="top" secondItem="HNM-ZC-cqp" secondAttribute="bottom" constant="10" id="aAv-Lb-fX1"/>
+                            <constraint firstItem="HNM-ZC-cqp" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" constant="44" id="aVw-Wg-7Pl"/>
+                            <constraint firstItem="Rxt-jL-G4s" firstAttribute="top" secondItem="ufn-Tr-ZFO" secondAttribute="bottom" constant="5" id="cWp-Vu-jNA"/>
+                            <constraint firstItem="SZZ-TL-hS3" firstAttribute="trailing" secondItem="B2a-tD-Rny" secondAttribute="trailing" id="ec9-Ri-IJ7"/>
+                            <constraint firstItem="SZZ-TL-hS3" firstAttribute="leading" secondItem="B2a-tD-Rny" secondAttribute="leading" id="fCT-6v-O4C"/>
+                            <constraint firstItem="B2a-tD-Rny" firstAttribute="top" secondItem="Rxt-jL-G4s" secondAttribute="bottom" constant="35" id="jQS-oh-3IB"/>
+                            <constraint firstItem="Rxt-jL-G4s" firstAttribute="firstBaseline" secondItem="USX-pT-gRU" secondAttribute="firstBaseline" id="kEm-hb-JM5"/>
+                            <constraint firstItem="pea-D0-7tj" firstAttribute="top" secondItem="vWX-fh-wuu" secondAttribute="bottom" constant="3" id="nw8-3S-7xe"/>
+                            <constraint firstItem="pea-D0-7tj" firstAttribute="centerX" secondItem="HNM-ZC-cqp" secondAttribute="centerX" id="oRY-Lk-CwR"/>
+                            <constraint firstItem="IG3-xZ-Xoy" firstAttribute="leading" secondItem="ufn-Tr-ZFO" secondAttribute="leading" id="pqY-P3-0ke"/>
+                            <constraint firstItem="USX-pT-gRU" firstAttribute="leading" secondItem="ReM-5j-pRe" secondAttribute="leading" id="pwt-6w-vDV"/>
+                            <constraint firstItem="Rxt-jL-G4s" firstAttribute="baseline" secondItem="USX-pT-gRU" secondAttribute="baseline" id="vpm-eq-xbx"/>
+                            <constraint firstItem="IG3-xZ-Xoy" firstAttribute="trailing" secondItem="ReM-5j-pRe" secondAttribute="trailing" id="wiB-NH-MNY"/>
+                            <constraint firstItem="Rxt-jL-G4s" firstAttribute="leading" secondItem="ufn-Tr-ZFO" secondAttribute="leading" id="wwt-2O-CzK"/>
+                            <constraint firstItem="HNM-ZC-cqp" firstAttribute="leading" secondItem="dMa-Id-2GR" secondAttribute="leading" id="xl6-yo-9jc"/>
+                            <constraint firstItem="IG3-xZ-Xoy" firstAttribute="top" secondItem="pea-D0-7tj" secondAttribute="bottom" constant="20" id="yQJ-7a-HgI"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="HBa-GH-Q3I"/>
+                    <connections>
+                        <outlet property="budgetLabel" destination="Rxt-jL-G4s" id="FmV-EC-IOU"/>
+                        <outlet property="budgetProgressBar" destination="SZZ-TL-hS3" id="jrL-7V-jvn"/>
+                        <outlet property="remainingLabel" destination="dMa-Id-2GR" id="0S3-gf-61i"/>
+                        <outlet property="spentLabel" destination="USX-pT-gRU" id="Y5L-X9-zan"/>
+                        <outlet property="statusLabel" destination="yQh-DB-Wp4" id="KY2-AH-gXt"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1796" y="289"/>
+        </scene>
+        <!--Home-->
+        <scene sceneID="Jt8-TC-G7j">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="WbT-qV-i6X" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Home" image="house.fill" catalog="system" id="AOo-XB-ogq"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="2I5-od-Zk3">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="qu5-zX-btD"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="5HI-oE-Wk7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="844" y="289"/>
+        </scene>
+        <!--Tab Bar Controller-->
+        <scene sceneID="3gR-TE-X9V">
+            <objects>
+                <tabBarController automaticallyAdjustsScrollViewInsets="NO" id="0m9-qr-zlF" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <tabBar key="tabBar" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" backgroundImage="house" catalog="system" id="5EU-Sc-sfB">
+                        <rect key="frame" x="0.0" y="0.0" width="1000" height="1000"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </tabBar>
+                    <connections>
+                        <segue destination="WbT-qV-i6X" kind="relationship" relationship="viewControllers" id="Z1w-hU-dzA"/>
+                        <segue destination="aLQ-U9-cxL" kind="relationship" relationship="viewControllers" id="S7C-Jb-3XL"/>
+                        <segue destination="Adt-hE-qDh" kind="relationship" relationship="viewControllers" id="fzf-3b-Bcb"/>
+                    </connections>
+                </tabBarController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="X2B-9V-zGg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-126" y="289"/>
+        </scene>
+        <!--Expenses-->
+        <scene sceneID="9Zc-KJ-Zo8">
+            <objects>
+                <viewController title="Expenses" id="NYF-4i-zkR" customClass="ExpensesViewController" customModule="BudgetBuddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qHm-Zq-M1G">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="Vl6-G8-kxL"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="BrP-SU-SHJ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CWo-xI-m4G" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="4574.8091603053435" y="-494.36619718309862"/>
+        </scene>
+        <!--Expenses-->
+        <scene sceneID="Q8f-9g-rpq">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="aLQ-U9-cxL" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Expenses" image="list.bullet" catalog="system" id="2nn-Km-23O"/>
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="R8S-vN-wV9">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="NYF-4i-zkR" kind="relationship" relationship="rootViewController" id="O5b-y1-8KK"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="mBr-Nn-OTG" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="3623.6641221374043" y="-494.36619718309862"/>
+        </scene>
+        <!--Budget View Controller-->
+        <scene sceneID="5oP-HB-CyP">
+            <objects>
+                <viewController id="5CL-Gf-mtn" customClass="BudgetViewController" customModule="BudgetBuddy" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="fZq-TK-7bD">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <viewLayoutGuide key="safeArea" id="vGc-H2-pqp"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="xen-ko-67s"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="fV4-l3-PvY" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2652.6717557251909" y="-494.36619718309862"/>
+        </scene>
+        <!--Budget-->
+        <scene sceneID="7Qk-ai-JNn">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="Adt-hE-qDh" sceneMemberID="viewController">
+                    <tabBarItem key="tabBarItem" title="Budget" image="wallet.bifold" catalog="system" id="iVi-OU-ndL"/>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="OuG-oB-Z0I"/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="FiI-aB-FN8">
+                        <rect key="frame" x="0.0" y="59" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="5CL-Gf-mtn" kind="relationship" relationship="rootViewController" id="dap-wz-23Y"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="syx-aK-voz" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1725.9541984732823" y="-494.36619718309862"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="0.5" width="128" height="128"/>
+        <image name="house" catalog="system" width="128" height="108"/>
+        <image name="house.fill" catalog="system" width="128" height="108"/>
+        <image name="list.bullet" catalog="system" width="128" height="91"/>
+        <image name="wallet.bifold" catalog="system" width="128" height="106"/>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemGray4Color">
+            <color red="0.81960784310000001" green="0.81960784310000001" blue="0.83921568629999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemGroupedBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.21960784310000001" blue="0.23529411759999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
